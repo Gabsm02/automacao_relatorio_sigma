@@ -13,6 +13,8 @@ Uso:
     python atualizar_historico.py --carga "caminho/da/carga.xlsx" --historico "caminho/historico.xlsx"
 """
 
+from __future__ import annotations
+
 import argparse
 import shutil
 import sys
